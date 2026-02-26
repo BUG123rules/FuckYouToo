@@ -2,20 +2,20 @@ import java.util.ArrayList;
 
 public class AnagramList
 {
-  // Initialize Variable
+  
   private final ArrayList<String> anagrams;
 
-  // Create new ArrayList anagrams and sort
+  
   public AnagramList(String word)
   {
     anagrams = new ArrayList<String>();
-    // Calls completeAnagrams with given word
+    
     completeAnagrams("", word);
-    // Calls sortAnagrams to resort anagrams
+    
     sortAnagrams();
   }
 
-  // Add Anagrams to ArrayList anagrams
+  
   private void completeAnagrams(String start, String end)
   {
     if (end.length() <= 1)
@@ -34,7 +34,7 @@ public class AnagramList
     }
   }
 
-  // Sorts ArrayList anagrams
+  
   private void sortAnagrams()
   {
     for( int i = 1; i < anagrams.size(); i++)
@@ -48,7 +48,7 @@ public class AnagramList
     }
   }
 
-  // Searches anagrams for given term
+  
   public int searchAnagrams(String target)
   {
     for (int i = 0; i < anagrams.size(); i++)
@@ -61,7 +61,7 @@ public class AnagramList
     return -1;
   }
 
-  // Used to get list of anagrams externally, do not remove
+  
   public ArrayList<String> getAnagrams()
   {
     return anagrams;

@@ -4,7 +4,7 @@ public class U6_L1_Activity_Two
 {
   public static void main(String[] args)
   {
-    // Create Array
+    
     int[] h = new int[10];
     h[0] = 1;
     h[1] = h[0] + 2;
@@ -17,13 +17,13 @@ public class U6_L1_Activity_Two
     h[8] = h[7] + 9;
     h[9] = h[8] + 10;
     
-    // Initialize Scanner
+    
     Scanner scan = new Scanner(System.in);
     
-    // User Input
+    
     int i = scan.nextInt();
     
-    // Final Output
+    
     if (i > 0 && i <= 10)
       System.out.print(h[i - 1]);
   }

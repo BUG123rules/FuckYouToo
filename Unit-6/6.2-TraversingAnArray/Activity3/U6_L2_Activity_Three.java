@@ -2,11 +2,11 @@ public class U6_L2_Activity_Three
 {
   public static int numDivisible(int num, int[] arr)
   {
-    // Create Variables
-    int divisor = num; /* Divide by provided num */
-    int numsDivisible = 0; /* 0 if no divisible values */
     
-    // Check Array for Divisible Value(s)
+    int divisor = num; 
+    int numsDivisible = 0; 
+    
+    
     for (int i = 0; i < arr.length; i++)
     {
       if (arr[i] % divisor == 0)
@@ -15,7 +15,7 @@ public class U6_L2_Activity_Three
       }
     }
     
-    // End
+    
     return numsDivisible;
   }
 }

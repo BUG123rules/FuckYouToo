@@ -1,5 +1,5 @@
-// Provided code from Project STEM.
-// No modifications were made to this file.
+
+
 
 import java.util.Scanner;
 public class runner_U6_L3_Activity_Three

@@ -1,12 +1,12 @@
 public class Farm
 {
-  // Initialize Variables
+  
   private Farmer theFarmer;
   private Animal firstAnimal;
   private Animal secondAnimal;
   private Animal thirdAnimal;
 
-  // Construct Farm with Specified Animals
+  
   public Farm(Farmer f, Animal a1, Animal a2, Animal a3)
   {
     theFarmer = f;
@@ -15,7 +15,7 @@ public class Farm
     thirdAnimal = a3;
   }
 
-  // Output to String
+  
   public String toString()
   {
     String s = theFarmer + " had a farm.";

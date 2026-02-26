@@ -2,13 +2,13 @@ public class StudentStatsArray
 {
   private final Student[] students;
 
-  // Constructor for students array
+  
   public StudentStatsArray(Student[] students) 
   {
     this.students = students;
   }
 
-  // Returns the average gpa of the students
+  
   public double averageGpa()
   {
     double total = 0;
@@ -16,10 +16,10 @@ public class StudentStatsArray
     {
       total += s.getGpa();
     }
-    return total / students.length; // t
+    return total / students.length; 
   }
 
-  // Returns the gpa range of the students
+  
   public double getGpaRange() 
   {
     double maxGpa = students[0].getGpa(), minGpa = students[0].getGpa();
@@ -37,7 +37,7 @@ public class StudentStatsArray
     return maxGpa - minGpa;
   }
 
-  // Returns the name of the student that has the longest length 
+  
   public String getLongestName()
   {
     String longestName = "";
@@ -49,7 +49,7 @@ public class StudentStatsArray
     return longestName;
   }
 
-  // Returns a count of the number freshman students
+  
   public int getNumFreshman()
   {
     int numFreshman = 0;
@@ -61,8 +61,8 @@ public class StudentStatsArray
     return numFreshman;
   }
 
-  // Returns the index of the first student with a name equal to name. 
-  // Returns -1 if not found
+  
+  
   public int search(String name) 
   {
     for (int i = 0; i < students.length; i++)
@@ -75,9 +75,9 @@ public class StudentStatsArray
     return -1;
   }
 
-  // Returns the index of the first student with a gpa greater than or equal to the gpa
-  // Returns -1 if not found
-  public int search(double gpa) // me when
+  
+  
+  public int search(double gpa) 
   {
     for (int i = 0; i < students.length; i++)
     {
@@ -87,8 +87,8 @@ public class StudentStatsArray
     return -1;
   }
 
-  // Returns 1 if the students are sorted in ascending order by their gpa; -1 if they
-  // are sorted in descending order; 0 otherwise.
+  
+  
   public int sortStatus() 
   {
     int sort = 0;
@@ -130,7 +130,7 @@ public class StudentStatsArray
     return sort;
   }
 
-  // Returns the array of students in JSON format
+  
   public String toString()
   {
     String output = "[\n";

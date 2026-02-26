@@ -1,5 +1,5 @@
-// Provided code from Project STEM.
-// No modifications were made to this file.
+
+
 
 import java.util.Scanner;
 
@@ -7,7 +7,7 @@ public class Battleship
 {
   public static void main(String[] args)
   {
-    // Set up board and print welcome
+    
     Board b = new Board();
     Scanner scan = new Scanner(System.in);
     System.out.println("Welcome to Battleship!\n");
@@ -21,7 +21,7 @@ public class Battleship
         return;
       if(ans.toLowerCase().equals("a"))
       {
-        // Get parameters for new ship
+        
         System.out.println("Starting in which row?");
         int r = scan.nextInt();
         System.out.println("Starting in which column?");
@@ -33,7 +33,7 @@ public class Battleship
         String d = scan.nextLine();
         boolean h = (d.toLowerCase().equals("h"));
 
-        // Call addShip method and return message based on true/false value
+        
         if(b.addShip(r, c, l, h))
         {
           System.out.println("\nNew ship added!\n");
@@ -55,7 +55,7 @@ public class Battleship
       }
     }
 
-    // As long as ships remain, play game
+    
     while(!b.gameOver())
     {
       System.out.println("Press \"s\" to shoot at a square, \"b\" to see the board, \"q\" to quit.");
@@ -63,16 +63,16 @@ public class Battleship
       if(ans.toLowerCase().equals("q"))
         return;
       else if(ans.toLowerCase().equals("s")){
-        // Get row and column to shoot
+        
         System.out.println("Input row.");
         int r = scan.nextInt();
         System.out.println("Input column.");
         int c = scan.nextInt();
 
-        // Perform shot and store result
+        
         int result = b.shoot(r,c);
 
-        // Choose message based on result
+        
         if(result == 1)
           System.out.println("\nHit!\n");
         else if(result == 0)

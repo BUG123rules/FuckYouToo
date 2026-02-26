@@ -1,6 +1,6 @@
 public class Person
 {
-  // Initialize Variables
+  
   private String firstName;
   private String lastName;
   private int age;
@@ -8,7 +8,7 @@ public class Person
   
   public Person(String f, String l, int a, String s)
   {
-    // Store Variables to Class
+    
     firstName = f;
     lastName = l;
     age = a;
@@ -17,7 +17,7 @@ public class Person
   
   public String toString()
   {
-    // Default Output
+    
     return "SSN: " + ssn + "\n\tName: " + firstName + " " + lastName + "\n\tAge: " + age; 
   }
 }

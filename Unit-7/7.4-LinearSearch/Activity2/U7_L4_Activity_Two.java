@@ -4,7 +4,7 @@ public class U7_L4_Activity_Two
 {
   public static int searchSecond(ArrayList<String> list, String word)
   {
-    // Check for word in list
+    
     for (String str: list)
     {
       if (str.equals(word))
@@ -17,7 +17,7 @@ public class U7_L4_Activity_Two
       }
     }
     
-    // Not Found
+    
     return -1;
   }
 }
